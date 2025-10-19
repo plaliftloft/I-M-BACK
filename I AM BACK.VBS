@@ -1,0 +1,7 @@
+x=msgbox("Hello",0+48,"hello")
+x=msgbox("I JUST CAME BACK TO GITHUB !!!!!!!!",0+48,"!!!!!!!!")
+X=msgbox("AND I CAME BACK WITH A NEW SCRIPT",0+64,"I CAME BACK WITH A NEW SCRIPT")
+Message=InputBox("THIS ONE")
+message=inputbox("DO YOU LIKE IT?")
+x=msgbox("thanks",0+64,"thx")
+x=msgbox("goodbye",0+16,"bye")
